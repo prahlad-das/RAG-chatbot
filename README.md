@@ -26,3 +26,15 @@ Modifying and manupulating the query process of RAG input to better express or p
 	- In this method, we take relevant chunk and also taking nearby relevant chunks to provide a wider window to LLM so that model can get broader context and minimize information loss.
 2. Meta Data Filtering
 	- In this method, we first get relevant chunks and then filter by metadata i.e. if financial reports are there spanning multiple years, we filter for relevant year before passing to LLM. 
+
+### Generator Enhancement ###
+1. Compressing the LLM Prompt
+	- The noise information in retrieved document chunks can impact accuracy. So compress the irrelevant details and emphasize the key paragraphs.
+2. Adjusting the Chunk Order in the prompt
+	- Researchers found that chunks on middle is overlooked by LLM so put low confidence chunks in the middle and high confidence on both ends. 
+
+### RAG Pipeline Enhancement ###
+1. Self-reflection
+	- The retrieved chunks might be ambiguious so we conduct reflection using Natural Language Inference or web search. 
+2. Query Routing with an Agent
+	- Sometimes, we don't need any retrieval to answer the query, for that we use an agent to route the query directly to LLM.
