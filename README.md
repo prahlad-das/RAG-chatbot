@@ -38,3 +38,5 @@ Modifying and manupulating the query process of RAG input to better express or p
 	- The retrieved chunks might be ambiguious so we conduct reflection using Natural Language Inference or web search. 
 2. Query Routing with an Agent
 	- Sometimes, we don't need any retrieval to answer the query, for that we use an agent to route the query directly to LLM.
+
+## RAG Examples ##
