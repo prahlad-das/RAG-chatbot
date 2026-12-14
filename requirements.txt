@@ -1,0 +1,5 @@
+pymilvus
+requests 
+tqdm
+pypdf
+google-genai

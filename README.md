@@ -39,4 +39,10 @@ Modifying and manupulating the query process of RAG input to better express or p
 2. Query Routing with an Agent
 	- Sometimes, we don't need any retrieval to answer the query, for that we use an agent to route the query directly to LLM.
 
-## RAG Examples ##
+## RAG for HR Policy ##
+
+Chunking Strategy
+https://community.databricks.com/t5/technical-blog/the-ultimate-guide-to-chunking-strategies-for-rag-applications/ba-p/113089
+
+Chunking size
+Getting full context from the chunks
